@@ -9,5 +9,35 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-001336-A7AE-FiveCycleBlowupsWitnessTriangleGoodnessThreshold",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "27363ed72638a14df07bc37f858def4712445d9b8e4e60bc48eb025a54f609d2",
+      "source": {
+        "revision": "209256cf46656ba9cb4e060fbfb90e162a76983e",
+        "path": "README.md",
+        "sha256": "1276f49fa11d3ef5b8045167615b439380237e2f30def4c2e716f01245dd58d6",
+        "authors": [
+          "Stephan Brandt",
+          "Gunnar Brinkmann",
+          "Thomas Harmuth"
+        ],
+        "locator": "Section 3, printed page 7, Problem 1. Construction starts in the last paragraph of page 6.",
+        "prior_credit": "Brandt, Brinkmann and Harmuth posed the question after computing small orders and observing that five-cycle blow-ups already yield some upper bounds."
+      },
+      "reading": {
+        "en": {
+          "statement": "For every sufficiently large integer $n$, put $k=\\lceil(2n-1)/5\\rceil$. Do there exist a connected graph $G$ with $n$ vertices and exactly $F(n)+1$ edges, and a graph $W$ obtained from the five-cycle blow-up with $k$ vertices in each class by deleting exactly $5k-(2n-1)$ vertices, such that $W$ contains no triangle and the complement of $W$ contains no copy of $G$ as a subgraph?",
+          "title": "Do five-cycle blow-ups witness the triangle-goodness threshold?",
+          "value": "Tests whether a specific family of triangle-free colorings suffices at the first edge count above the universal threshold."
+        },
+        "zh": {
+          "statement": "对每个充分大的整数 $n$，令 $k=\\lceil(2n-1)/5\\rceil$。是否存在一个恰有 $n$ 个顶点和 $F(n)+1$ 条边的连通图 $G$，以及一个从每类有 $k$ 个顶点的五边形膨胀图中恰删除 $5k-(2n-1)$ 个顶点所得的图 $W$，使得 $W$ 不含三角形，且 $W$ 的补图不含与 $G$ 同构的子图？",
+          "title": "五边形膨胀图能否见证三角形良图的全称阈值？",
+          "value": "检验在刚超过全称阈值的边数处，一类指定的无三角形染色是否足以提供见证。"
+        }
+      }
+    }
+  }
 }
